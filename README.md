@@ -15,6 +15,16 @@
 
 Lisensi: **[GNU General Public License v3.0](LICENSE)**
 
+## 🖼️ Preview Menu Mod
+
+Antarmuka mod dibuat untuk navigasi remote TV. Drawer di sisi kanan menjaga video tetap terlihat sambil menyediakan kontrol utama dan informasi diagnostik stream secara langsung.
+
+<p align="center">
+  <img src="docs/screenshots/mod-menu-en.svg" alt="Preview menu iQiya Mod v2.2 di Samsung Tizen TV" width="900">
+</p>
+
+<p align="center"><em>iQiya Mod v2.2 — menu English dengan kontrol ramah remote dan diagnostik stream.</em></p>
+
 ![Samsung Tizen TV](https://img.shields.io/badge/Samsung%20Tizen%20TV-supported-00b894?style=flat-square)
 ![Tizen 5.0+](https://img.shields.io/badge/Tizen-5.0%2B-0984e3?style=flat-square)
 ![Unsigned WGT](https://img.shields.io/badge/build-unsigned%20WGT-f39c12?style=flat-square)
