@@ -1,0 +1,22 @@
+.background {
+    background: center no-repeat url(https://www.iqiyipic.com/lequ/20230625/bg.png);
+  }
+  
+  .logo {
+    background-image: url(https://www.iqiyipic.com/lequ/20230625/logo.png);
+    background-size:600px 240px;
+  }
+  
+  .progressBar {
+    background-color: #00AE2E;
+  }
+  
+  .splash {
+    background: url(https://www.iqiyipic.com/lequ/20230625/splash.webp);
+    background-size: 100% 100%;
+  }
+  
+  .watermark {
+    background-image: url(https://www.iqiyipic.com/lequ/20230625/watermark.png);
+    background-size: 57px 57px;
+  }

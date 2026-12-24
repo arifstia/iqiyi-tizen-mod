@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tizen Studio & IDE metadata
+.metadata/
+.settings/
+.tproject
+.project
+.sign/
+.vscode/
+.idea/
+
+# Signing certificates & secrets (NEVER commit these!)
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pwd
+profiles.xml
+author.p12
+distributor.p12
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+node_modules/
