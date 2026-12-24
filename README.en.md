@@ -4,6 +4,16 @@
 
 License: **[GNU General Public License v3.0](LICENSE)**
 
+## Mod Menu Preview
+
+The English interface is designed for TV remotes: a compact right-side drawer keeps the player visible while exposing the most-used controls and live stream information.
+
+<p align="center">
+  <img src="docs/screenshots/mod-menu-en.svg" alt="iQiya Mod v2.2 English menu on Samsung Tizen TV" width="900">
+</p>
+
+<p align="center"><em>iQiya Mod v2.2 — English menu with remote-friendly controls and stream diagnostics.</em></p>
+
 Lightweight interface and utility mod for the **iQiya** **Samsung Tizen TV** app (`project/` is ready to import into Tizen Studio, and `build/aqiyi-unsigned.wgt` is ready to sign).
 
 > **Version Info**

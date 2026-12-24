@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">iQiya Mod English menu on Samsung Tizen TV</title>
+  <desc id="desc">A dark TV player with the iQiya Mod control drawer open on the right.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".5" stop-color="#26334d"/><stop offset="1" stop-color="#0a0e18"/></linearGradient>
+    <linearGradient id="scene" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e5570"/><stop offset=".45" stop-color="#8b4f44"/><stop offset="1" stop-color="#191525"/></linearGradient>
+    <linearGradient id="drawer" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#131c2e"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1110" height="900" fill="url(#scene)" opacity=".8"/>
+  <path d="M0 600 C180 480 310 530 480 430 S820 300 1110 470 V900 H0Z" fill="#10182a" opacity=".72"/>
+  <circle cx="280" cy="285" r="115" fill="#e3b37a" opacity=".45"/>
+  <path d="M150 590 C180 420 390 380 520 610 M500 610 C560 390 760 370 900 620" fill="none" stroke="#d9a68a" stroke-width="28" opacity=".18"/>
+  <rect x="68" y="55" width="150" height="42" rx="21" fill="#08101d" opacity=".82"/>
+  <text x="143" y="83" text-anchor="middle" fill="#dce8f5" font-family="Arial,sans-serif" font-size="20" font-weight="700">▶  iQIYI</text>
+  <text x="68" y="760" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">The Long Season</text>
+  <text x="68" y="796" fill="#b9c7d9" font-family="Arial,sans-serif" font-size="18">Episode 12  ·  1080p  ·  English subtitles</text>
+  <rect x="68" y="830" width="930" height="5" rx="3" fill="#3b506b"/><rect x="68" y="830" width="530" height="5" rx="3" fill="#00d084"/><circle cx="598" cy="832" r="9" fill="#fff"/>
+  <rect x="1080" y="40" width="470" height="820" rx="26" fill="#000" opacity=".5" filter="url(#shadow)"/>
+  <rect x="1060" y="25" width="470" height="820" rx="26" fill="url(#drawer)" stroke="#31445e" stroke-width="2"/>
+  <text x="1100" y="76" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">iQiya Mod</text>
+  <text x="1100" y="105" fill="#8294ad" font-family="Arial,sans-serif" font-size="15">v2.2  ·  TV controls</text>
+  <circle cx="1478" cy="70" r="18" fill="#213149"/><text x="1478" y="77" text-anchor="middle" fill="#cbd7e5" font-family="Arial,sans-serif" font-size="19">×</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="1090" y="130" width="410" height="55" rx="12" fill="#1d2b40"/><text x="1120" y="165" fill="#f6f9fc" font-size="19">◉  Master Switch</text><rect x="1426" y="146" width="44" height="24" rx="12" fill="#00d084"/><circle cx="1458" cy="158" r="9" fill="#fff"/>
+    <rect x="1090" y="195" width="410" height="55" rx="12" fill="#101a2b"/><text x="1120" y="230" fill="#f6f9fc" font-size="19">▣  Ad Block</text><rect x="1426" y="211" width="44" height="24" rx="12" fill="#00d084"/><circle cx="1458" cy="223" r="9" fill="#fff"/>
+    <rect x="1090" y="260" width="410" height="55" rx="12" fill="#101a2b"/><text x="1120" y="295" fill="#f6f9fc" font-size="19">◈  Auto Quality</text><text x="1435" y="295" fill="#62e6b0" font-size="17">1080p</text>
+    <rect x="1090" y="325" width="410" height="55" rx="12" fill="#101a2b"/><text x="1120" y="360" fill="#f6f9fc" font-size="19">文  Language</text><text x="1435" y="360" fill="#b9c7d9" font-size="17">English</text>
+    <rect x="1090" y="390" width="410" height="55" rx="12" fill="#101a2b"/><text x="1120" y="425" fill="#f6f9fc" font-size="19">◷  Digital Clock</text><rect x="1426" y="406" width="44" height="24" rx="12" fill="#00d084"/><circle cx="1458" cy="418" r="9" fill="#fff"/>
+    <rect x="1090" y="455" width="198" height="55" rx="12" fill="#101a2b"/><text x="1120" y="490" fill="#f6f9fc" font-size="18">↻  Reload App</text><rect x="1302" y="455" width="198" height="55" rx="12" fill="#101a2b"/><text x="1325" y="490" fill="#f6f9fc" font-size="18">↺  Reset</text>
+    <rect x="1090" y="520" width="410" height="55" rx="12" fill="#101a2b"/><text x="1120" y="555" fill="#f6f9fc" font-size="19">←  Close Menu</text>
+    <rect x="1090" y="605" width="410" height="180" rx="15" fill="#0a1423" stroke="#273b55"/><text x="1115" y="638" fill="#fff" font-size="17" font-weight="700">Stream Diagnostics</text><text x="1115" y="670" fill="#8195ad" font-size="14">SERVER</text><text x="1435" y="670" fill="#5ee6ae" font-size="15">A00000</text><text x="1115" y="700" fill="#8195ad" font-size="14">OFFERED</text><text x="1295" y="700" fill="#dce8f5" font-size="15">360p / 480p / 720p / 1080p</text><text x="1115" y="730" fill="#8195ad" font-size="14">SELECTED</text><text x="1295" y="730" fill="#dce8f5" font-size="15">1080p  ·  H.264</text><text x="1115" y="760" fill="#8195ad" font-size="14">DURATION</text><text x="1360" y="760" fill="#5ee6ae" font-size="15">Full</text>
+  </g>
+  <text x="1090" y="820" fill="#71859f" font-family="Arial,sans-serif" font-size="13">▲ / ▼ navigate   ·   OK select   ·   BACK close</text>
+</svg>
