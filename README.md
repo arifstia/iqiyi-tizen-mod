@@ -11,6 +11,25 @@ Mod antarmuka dan utilitas ringan untuk aplikasi **iQiya** di **Samsung Tizen TV
 > - **Package ID**: `IqiyaCln26` (10 karakter, valid Tizen)
 > - **Status Build**: Unsigned (`build/aqiyi-unsigned.wgt`, MD5: `acbc9a44a73249fe5105e2a301be7940`)
 
+## Tentang Proyek
+
+**iQiya TV Mod** adalah proyek komunitas open-source untuk menghadirkan pengalaman menonton iQiyi yang lebih bersih, ringan, dan nyaman di Samsung Tizen TV. Mod ini menambahkan menu kontrol yang dapat dinavigasi dengan remote, pemilih kualitas video, jam digital, pemuatan ulang aplikasi, serta diagnostik stream—semuanya berjalan dari aset lokal agar tetap responsif di perangkat TV.
+
+Proyek ini cocok untuk pengguna, pengembang Tizen, dan pembuat mod yang ingin:
+
+- memasang project Tizen yang siap dipelajari dan dikembangkan;
+- mengontrol fitur mod langsung dari remote TV tanpa keyboard tambahan;
+- memeriksa kualitas, codec, bitrate, dan durasi playlist saat troubleshooting;
+- ikut berkontribusi melalui issue, pull request, dan laporan kompatibilitas.
+
+> **Penting:** proyek ini tidak membypass akun VIP, token, DRM, atau otorisasi server. Ketersediaan konten tetap mengikuti hak akses akun dan respons server iQIYI.
+
+### Kata Kunci
+
+`Samsung Tizen TV` · `iQIYI` · `iQiya` · `Tizen Studio` · `Tizen WGT` · `TV remote` · `stream diagnostics` · `open source mod`
+
+Jika proyek ini membantu, berikan ⭐ di GitHub dan bagikan halaman repository agar pengguna Tizen lain dapat menemukannya.
+
 ---
 
 ## Struktur Repositori
