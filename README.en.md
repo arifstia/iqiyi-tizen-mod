@@ -2,6 +2,8 @@
 
 [Bahasa Indonesia](README.md) · **English** · [Changelog](CHANGELOG.md)
 
+License: **[GNU General Public License v3.0](LICENSE)**
+
 Lightweight interface and utility mod for the **iQiya** **Samsung Tizen TV** app (`project/` is ready to import into Tizen Studio, and `build/aqiyi-unsigned.wgt` is ready to sign).
 
 > **Version Info**

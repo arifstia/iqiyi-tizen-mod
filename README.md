@@ -11,6 +11,8 @@
 
 **Bahasa Indonesia** · [English](README.en.md) · [Changelog](CHANGELOG.md) · [Download Release](https://github.com/arifstia/iqiyi-tizen-mod/releases/latest)
 
+Lisensi: **[GNU General Public License v3.0](LICENSE)**
+
 ![Samsung Tizen TV](https://img.shields.io/badge/Samsung%20Tizen%20TV-supported-00b894?style=flat-square)
 ![Tizen 5.0+](https://img.shields.io/badge/Tizen-5.0%2B-0984e3?style=flat-square)
 ![Unsigned WGT](https://img.shields.io/badge/build-unsigned%20WGT-f39c12?style=flat-square)
@@ -146,6 +148,12 @@ Jika project ini bermanfaat, bantu dengan memberi **Star ⭐**, membagikan repos
 
 - Mod & UI: **ar_sep**
 - Target: **Samsung Tizen TV** (`required_version="5.0+"`)
+
+## ⚖️ Lisensi
+
+Project ini dirilis di bawah **GNU General Public License v3.0 (GPL-3.0)**. Anda bebas menggunakan, mempelajari, memodifikasi, dan mendistribusikan project ini sesuai ketentuan lisensi. Distribusi versi modifikasi wajib menyertakan source code terkait, pemberitahuan perubahan, serta lisensi yang sama.
+
+Teks lengkap lisensi tersedia di [`LICENSE`](LICENSE).
 
 ---
 
