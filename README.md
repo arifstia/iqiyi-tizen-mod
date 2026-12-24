@@ -1,6 +1,8 @@
 # iQiya TV Mod
 
 > Pengalaman iQiyi yang lebih bersih, ringan, dan mudah dikontrol di Samsung Tizen TV.
+>
+> **iQiyi Tizen MOD** — remote-friendly ad control, auto quality, stream diagnostics, dan instalasi mudah untuk Samsung Tizen TV 5.0+.
 
 <p>
   <a href="https://github.com/arifstia/iqiyi-tizen-mod/releases"><img src="https://img.shields.io/github/v/release/arifstia/iqiyi-tizen-mod?style=for-the-badge&label=release&color=00b894" alt="Latest release"></a>
