@@ -12,7 +12,7 @@
 **Bahasa Indonesia** · [English](README.en.md) · [Changelog](CHANGELOG.md) · [Download Release](https://github.com/arifstia/iqiyi-tizen-mod/releases/latest)
 
 ![Samsung Tizen TV](https://img.shields.io/badge/Samsung%20Tizen%20TV-supported-00b894?style=flat-square)
-![Tizen 2.4+](https://img.shields.io/badge/Tizen-2.4%2B-0984e3?style=flat-square)
+![Tizen 5.0+](https://img.shields.io/badge/Tizen-5.0%2B-0984e3?style=flat-square)
 ![Unsigned WGT](https://img.shields.io/badge/build-unsigned%20WGT-f39c12?style=flat-square)
 ![Open Source](https://img.shields.io/badge/project-open%20source-6c5ce7?style=flat-square)
 
@@ -43,6 +43,8 @@
 | [`aqiyi-unsigned.wgt`](https://github.com/arifstia/iqiyi-tizen-mod/releases/latest) | Paket Tizen siap ditandatangani sebelum instalasi. |
 
 Versi saat ini: **v2.2.0** · Application version: **10.1.4** · Package ID: `IqiyaCln26`
+
+> **Persyaratan sistem:** Samsung Tizen TV dengan **Tizen 5.0 atau lebih baru**. TV dengan Tizen di bawah 5.0 tidak termasuk target dukungan release ini.
 
 ## 📺 Instalasi
 
@@ -106,7 +108,7 @@ Jika 4K menampilkan `NOT SUPPORTED`, matikan **Auto Quality** atau pilih 1080p s
 | TV tidak terdeteksi | Pastikan jaringan sama, **Host PC IP** benar, dan firewall mengizinkan koneksi lokal. |
 | Certificate/DUID error | Ulangi Samsung sign-in dan gunakan sertifikat yang mencakup DUID TV. |
 | Package/signature gagal | Gunakan file `.wgt` asli dan jangan mengubah paket setelah ditandatangani. |
-| Aplikasi tidak muncul | Restart TV, buka ulang menu Apps, dan pastikan TV memakai Tizen. |
+| Aplikasi tidak muncul | Restart TV, buka ulang menu Apps, dan pastikan TV memakai **Tizen 5.0 atau lebih baru**. |
 | Versi lama masih tampil | Tutup aplikasi, tekan **HOME**, lalu jalankan kembali. |
 
 ## 🗂️ Struktur Repository
@@ -143,7 +145,7 @@ Jika project ini bermanfaat, bantu dengan memberi **Star ⭐**, membagikan repos
 ## 📄 Kredit
 
 - Mod & UI: **ar_sep**
-- Target: **Samsung Tizen TV** (`required_version="2.4"`)
+- Target: **Samsung Tizen TV** (`required_version="5.0+"`)
 
 ---
 
