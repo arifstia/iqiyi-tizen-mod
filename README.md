@@ -115,7 +115,36 @@ Saat video sedang diputar, buka menu `iQiya Mod` untuk melihat informasi di kart
 
 ---
 
-## Cara Sign & Install ke Samsung Tizen TV
+## Instalasi ke Samsung Tizen TV
+
+### Metode 1: Apps2Samsung (paling mudah)
+
+[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) adalah installer one-click untuk Samsung TV, projector, dan smart monitor berbasis Tizen. Aplikasi ini dapat menemukan TV, membuat sertifikat Samsung, menandatangani file `.wgt`, lalu memasangnya tanpa perlu membuka Tizen Studio.
+
+#### Persiapan TV
+
+1. Pastikan TV dan komputer/ponsel berada di jaringan Wi-Fi/LAN yang sama.
+2. Aktifkan **Developer Mode** di TV Samsung:
+   - Buka **Apps** lalu tekan kombinasi remote **12345** (pada beberapa model gunakan menu Developer Mode yang tersedia di Apps).
+   - Aktifkan **Developer Mode**.
+   - Masukkan alamat IP komputer/ponsel yang akan menjalankan Apps2Samsung pada kolom **Host PC IP**.
+   - Restart TV jika diminta.
+3. Setelah TV menyala kembali, pastikan Developer Mode masih aktif dan koneksi jaringan tidak berubah.
+
+#### Instal dari Apps2Samsung
+
+1. Unduh Apps2Samsung dari [halaman releases](https://github.com/Apps2Samsung/Apps2Samsung/releases) untuk Windows, Linux, macOS, atau Android. Versi iPhone tersedia melalui SideStore sesuai panduan proyek Apps2Samsung.
+2. Buka Apps2Samsung dan izinkan akses jaringan lokal jika diminta.
+3. Pilih TV Samsung yang terdeteksi. Jika belum muncul, periksa kembali jaringan, **Host PC IP**, dan status Developer Mode.
+4. Pilih opsi untuk memasang **file sendiri / custom `.wgt`**.
+5. Pilih file `build/aqiyi-unsigned.wgt` dari repository ini. Jika menggunakan file release, unduh asset `.wgt` dari [Release v2.2.0](https://github.com/arifstia/iqiyi-tizen-mod/releases/tag/v2.2.0).
+6. Ikuti proses **Samsung sign-in** satu kali. Apps2Samsung akan membuat dan menyimpan sertifikat yang sesuai dengan TV tersebut.
+7. Tekan **Install** dan tunggu sampai proses sign serta pemasangan selesai.
+8. Buka aplikasi dari **Home > Apps**. Jika aplikasi belum terlihat atau aset lama masih muncul, tekan **Home**, tutup aplikasi, lalu jalankan kembali.
+
+> **Catatan:** file `aqiyi-unsigned.wgt` memang belum ditandatangani. Apps2Samsung menandatanganinya untuk TV yang dipilih sebelum instalasi. Sertifikat terikat pada TV/DUID, jadi file hasil sign dari satu TV tidak selalu bisa dipasang di TV lain.
+
+### Metode 2: Tizen Studio / CLI
 
 1. Aktifkan **Developer Mode** di TV Samsung dan catat **DUID** TV.
 2. Buat **Samsung Certificate** (*Author* + *Distributor*) menggunakan DUID TV melalui **Tizen Studio Certificate Manager**.
@@ -127,6 +156,14 @@ tizen install -n build/aqiyi-unsigned.wgt -t <NAMA_DEVICE_TV>
 ```
 
 > **Tips setelah install**: Tekan tombol **HOME** pada remote, lalu buka ulang aplikasi sekali lagi agar Service Worker memuat versi terbaru.
+
+### Troubleshooting Instalasi
+
+- **TV tidak terdeteksi:** pastikan perangkat berada di jaringan yang sama, IP pada **Host PC IP** benar, dan firewall tidak memblokir koneksi lokal.
+- **Certificate/DUID error:** ulangi proses Samsung sign-in dan gunakan sertifikat yang mencakup DUID TV tersebut.
+- **Install gagal karena package/signature:** gunakan file `.wgt` asli dari release dan biarkan Apps2Samsung melakukan proses sign; jangan mengubah isi paket setelah ditandatangani.
+- **Aplikasi tidak muncul:** restart TV, buka kembali menu Apps, dan pastikan model TV menggunakan Tizen (TV Orsay lama tidak didukung).
+- **Aplikasi terbuka tetapi versi lama tampil:** tutup aplikasi sepenuhnya, tekan **HOME**, lalu jalankan ulang agar cache Service Worker diperbarui.
 
 ---
 

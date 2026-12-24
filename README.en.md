@@ -115,7 +115,36 @@ Open the `iQiya Mod` menu while playing a video to inspect the **Stream Diagnost
 
 ---
 
-## How to Sign & Install on Samsung Tizen TV
+## Installing on Samsung Tizen TV
+
+### Method 1: Apps2Samsung (easiest)
+
+[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) is a one-click installer for Samsung TVs, projectors, and smart monitors running Tizen. It can discover the TV, create a Samsung certificate, sign the `.wgt` file, and install it without opening Tizen Studio.
+
+#### Prepare the TV
+
+1. Put the TV and the computer/phone on the same Wi-Fi/LAN network.
+2. Enable **Developer Mode** on the Samsung TV:
+   - Open **Apps**, then press **12345** on the remote (some models provide Developer Mode through the Apps settings instead).
+   - Enable **Developer Mode**.
+   - Enter the IP address of the computer/phone running Apps2Samsung in **Host PC IP**.
+   - Restart the TV if prompted.
+3. After the TV restarts, confirm that Developer Mode is still enabled and the network has not changed.
+
+#### Install with Apps2Samsung
+
+1. Download Apps2Samsung for Windows, Linux, macOS, or Android from the [releases page](https://github.com/Apps2Samsung/Apps2Samsung/releases). The iPhone version is available through SideStore as described by the Apps2Samsung project.
+2. Open Apps2Samsung and allow local-network access if requested.
+3. Select the detected Samsung TV. If it does not appear, check the network, **Host PC IP**, and Developer Mode status.
+4. Choose the option to install a **custom/local `.wgt` file**.
+5. Select `build/aqiyi-unsigned.wgt` from this repository. If using a release asset, download the `.wgt` from [Release v2.2.0](https://github.com/arifstia/iqiyi-tizen-mod/releases/tag/v2.2.0).
+6. Complete the **Samsung sign-in** once. Apps2Samsung will create and store a certificate for that TV.
+7. Press **Install** and wait for signing and installation to finish.
+8. Launch the app from **Home > Apps**. If it is not visible or old assets are still shown, press **Home**, close the app, and launch it again.
+
+> **Note:** `aqiyi-unsigned.wgt` is intentionally unsigned. Apps2Samsung signs it for the selected TV before installing it. The certificate is tied to the TV/DUID, so a package signed for one TV may not install on another TV.
+
+### Method 2: Tizen Studio / CLI
 
 1. Enable **Developer Mode** on your Samsung TV and note its **DUID**.
 2. Create a **Samsung Certificate** (*Author* + *Distributor*) using your TV's DUID in **Tizen Studio Certificate Manager**.
@@ -127,6 +156,14 @@ tizen install -n build/aqiyi-unsigned.wgt -t <TV_DEVICE_NAME>
 ```
 
 > **Post-install tip**: Press **HOME** on the remote and relaunch the app once so the Service Worker refreshes cached assets.
+
+### Installation Troubleshooting
+
+- **TV not detected:** make sure both devices are on the same network, **Host PC IP** is correct, and the firewall allows local connections.
+- **Certificate/DUID error:** repeat Samsung sign-in and use a certificate that includes the TV's DUID.
+- **Install failed due to package/signature:** use the original `.wgt` from the release and let Apps2Samsung perform signing; do not modify the package after signing.
+- **App does not appear:** restart the TV, reopen the Apps menu, and confirm that the model runs Tizen (older Orsay TVs are not supported).
+- **Old version still appears:** fully close the app, press **HOME**, and relaunch it so the Service Worker cache can refresh.
 
 ---
 
